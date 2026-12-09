@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "message": "Emon Pay has been turned off by the developer. Please contact support.",
+  "min_version": "",
+  "blocked_devices": [],
+  "blocked_keys": []
+}
